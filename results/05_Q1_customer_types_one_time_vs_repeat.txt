@@ -1,0 +1,4 @@
+customer_type|customers|pct_of_customers|revenue |pct_of_revenue|avg_order_value|
+-------------+---------+----------------+--------+--------------+---------------+
+repeat       |     2801|            3.00|  728409|          5.51|         123.02|
+one-time     |    90557|           97.00|12493089|         94.49|         137.96|

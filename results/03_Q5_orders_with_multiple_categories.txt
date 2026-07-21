@@ -1,0 +1,3 @@
+orders_with_multiple_categories|total_orders|pct_orders_with_multiple_categories|
+-------------------------------+------------+-----------------------------------+
+                            723|       96478|                               0.75|

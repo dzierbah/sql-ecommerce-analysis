@@ -1,0 +1,6 @@
+time_of_day|num_orders|pct_of_orders|
+-----------+----------+-------------+
+afternoon  |     37183|        38.54|
+evening    |     23433|        24.29|
+morning    |     21594|        22.38|
+night      |     14268|        14.79|

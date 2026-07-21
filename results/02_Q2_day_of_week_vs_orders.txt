@@ -1,0 +1,9 @@
+day_of_week|num_orders|
+-----------+----------+
+Monday     |     15701|
+Tuesday    |     15503|
+Wednesday  |     15076|
+Thursday   |     14323|
+Friday     |     13685|
+Sunday     |     11635|
+Saturday   |     10555|

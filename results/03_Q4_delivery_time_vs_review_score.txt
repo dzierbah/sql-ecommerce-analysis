@@ -1,0 +1,6 @@
+delivery_time|average_score|
+-------------+-------------+
+0-7 days     |         4.42|
+8-14 days    |         4.31|
+15-30 days   |         3.98|
+30+ days     |         2.26|
